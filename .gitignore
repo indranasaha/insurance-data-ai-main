@@ -1,0 +1,72 @@
+# Databricks Asset Bundle
+.databricks/
+.bundle/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*.ipynb
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Security scan reports
+bandit_report.json
+
+# Environment files
+.env
+.env.local
+config/*.json
+!config/template.json
+
+# Databricks configs
+.databrickscfg
+
+# Terraform (if used)
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Data files (don't commit large data files)
+*.csv
+*.parquet
+*.json.gz
+data/
+
+# Secrets
+secrets/
+*.pem
+*.key
+
